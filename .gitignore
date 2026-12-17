@@ -1,0 +1,12 @@
+# Object files
+*.o
+
+# Executable files
+src/main
+src/mypreprocessor
+
+# Generated preprocessor output
+test/*.i
+
+# macOS files
+.DS_Store
